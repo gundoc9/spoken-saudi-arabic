@@ -332,18 +332,6 @@ p { margin: 0; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
-
-<style>
-/* The way back to the author's site, ganeshsivasankara.com: top left of the opening screen, in this app's own
-   link colour and type. It opens in the same tab, because it goes back to the site a visitor came from. */
-.gsback{display:block}
-.gsback a{display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:0 0 0 -1px;padding:0;border:0;background:none;font-family:var(--ui);font-size:15px;font-weight:600;font-style:normal;line-height:1;letter-spacing:0;text-transform:none;color:var(--accent);text-decoration:none;-webkit-tap-highlight-color:transparent}
-.gsback a span{font-size:24px;font-weight:400;line-height:1;position:relative;top:-1px}
-.gsback a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
-@media print{.gsback{display:none!important}}
-.toc-card>.gsback{flex:none;margin:-14px 0 -6px}
-.rail>.gsback{margin:-12px 0 2px}
-</style>
 </head>
 <body>
 <div id="app"></div>
@@ -588,7 +576,6 @@ function tocList(current) {
 }
 function phoneToc() {
   return `<div class="toc-card">
-    <div class="gsback"><a href="https://ganeshsivasankara.com/work.html" aria-label="Back to ganeshsivasankara.com"><span aria-hidden="true">‹</span>ganeshsivasankara.com</a></div>
     <h1>${esc(DATA.title)}</h1>
     <p class="lede">${total} phrases from the anaesthetic room to recovery, each spoken by a Saudi voice.</p>
     ${tocList(null)}
@@ -787,7 +774,6 @@ function renderWide() {
     : `<div class="grid">${s.rows.map(r => wideCard(s, r)).join("")}</div>`;
   app.innerHTML = `<div class="wide">
     <aside class="rail">
-      <div class="gsback"><a href="https://ganeshsivasankara.com/work.html" aria-label="Back to ganeshsivasankara.com"><span aria-hidden="true">‹</span>ganeshsivasankara.com</a></div>
       <h1>${esc(DATA.title)}</h1>
       <p class="lede">${total} phrases from the anaesthetic room to recovery, each one spoken by a Saudi voice.</p>
       <div class="group"><span class="k">${labels ? (s.id === "back" ? "Who is speaking" : "Speaking") : s.id === "pain" ? "Numbers are the same for everyone" : s.id === "sounds" ? "Examples from the phrases" : "Said to the mother of a boy"}</span>${labels ? whoControl(s) : ""}</div>
