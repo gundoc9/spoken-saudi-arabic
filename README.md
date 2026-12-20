@@ -2,7 +2,7 @@
 
 102 phrases from the anaesthetic room to recovery, each spoken by a Saudi voice. Where the Arabic changes for a man or a woman, both forms are there.
 
-Open it on your phone: https://gundoc9.github.io/spoken-saudi-arabic/
+Open it on your phone: https://ganeshsivasankara.com/spoken-saudi-arabic/
 
 - Play any phrase, slower if you need it, or turn on Listen & repeat
 - Test yourself with the Arabic hidden, or take the ten-question listening quiz
